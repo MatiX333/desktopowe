@@ -1,0 +1,61 @@
+﻿<Window x:Class="tablicaJednowymiarowa_cz1.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Tablica jednowymiarowa. AL"
+        Height="430"
+        Width="420"
+        MinHeight="430"
+        MinWidth="420"
+        WindowStartupLocation="CenterScreen">
+
+    <Grid Margin="7">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="165"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <GroupBox Header="Podgląd wyników"
+                  Grid.Column="0"
+                  Margin="0,0,15,0">
+
+            <TextBox x:Name="textBox1"
+                     IsReadOnly="True"
+                     AcceptsReturn="True"
+                     TextWrapping="NoWrap"
+                     VerticalScrollBarVisibility="Auto"
+                     HorizontalScrollBarVisibility="Auto"
+                     FontSize="12"
+                     BorderThickness="0"/>
+        </GroupBox>
+
+        <StackPanel Grid.Column="1"
+                    VerticalAlignment="Top"
+                    HorizontalAlignment="Center"
+                    Margin="15,35,15,0">
+
+            <Button Content="Zad. 1"
+                    Width="155"
+                    Height="42"
+                    Margin="0,0,0,30"
+                    Click="button1_Click"/>
+
+            <Button Content="Zad. 2"
+                    Width="155"
+                    Height="42"
+                    Margin="0,0,0,30"
+                    Click="button2_Click"/>
+
+            <Button Content="Zad. 3"
+                    Width="155"
+                    Height="42"
+                    Margin="0,0,0,30"
+                    Click="button3_Click"/>
+
+            <Button Content="Zad. 4"
+                    Width="155"
+                    Height="42"
+                    Click="button4_Click"/>
+
+        </StackPanel>
+    </Grid>
+</Window>

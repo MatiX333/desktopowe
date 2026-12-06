@@ -26,3 +26,17 @@ F:\prace\desktopowe\zegaran\zegaran\obj\Debug\zegaran.csproj.GenerateResource.ca
 F:\prace\desktopowe\zegaran\zegaran\obj\Debug\zegaran.csproj.CoreCompileInputs.cache
 F:\prace\desktopowe\zegaran\zegaran\obj\Debug\zegaran.exe
 F:\prace\desktopowe\zegaran\zegaran\obj\Debug\zegaran.pdb
+E:\desktopowe\zegarkal\zegaran\zegaran\bin\Debug\zegaran.exe.config
+E:\desktopowe\zegarkal\zegaran\zegaran\bin\Debug\zegaran.exe
+E:\desktopowe\zegarkal\zegaran\zegaran\bin\Debug\zegaran.pdb
+E:\desktopowe\zegarkal\zegaran\zegaran\obj\Debug\zegaran.csproj.AssemblyReference.cache
+E:\desktopowe\zegarkal\zegaran\zegaran\obj\Debug\MainWindow.baml
+E:\desktopowe\zegarkal\zegaran\zegaran\obj\Debug\MainWindow.g.cs
+E:\desktopowe\zegarkal\zegaran\zegaran\obj\Debug\App.g.cs
+E:\desktopowe\zegarkal\zegaran\zegaran\obj\Debug\zegaran_MarkupCompile.cache
+E:\desktopowe\zegarkal\zegaran\zegaran\obj\Debug\zegaran.g.resources
+E:\desktopowe\zegarkal\zegaran\zegaran\obj\Debug\zegaran.Properties.Resources.resources
+E:\desktopowe\zegarkal\zegaran\zegaran\obj\Debug\zegaran.csproj.GenerateResource.cache
+E:\desktopowe\zegarkal\zegaran\zegaran\obj\Debug\zegaran.csproj.CoreCompileInputs.cache
+E:\desktopowe\zegarkal\zegaran\zegaran\obj\Debug\zegaran.exe
+E:\desktopowe\zegarkal\zegaran\zegaran\obj\Debug\zegaran.pdb

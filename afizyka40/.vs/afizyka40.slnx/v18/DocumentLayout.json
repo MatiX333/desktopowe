@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\egzamin\\source\\repos\\afizyka40\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F7FBCD18-216A-41D6-82D4-483DEB36E1D6}|afizyka40\\afizyka40.csproj|c:\\users\\egzamin\\source\\repos\\afizyka40\\afizyka40\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7FBCD18-216A-41D6-82D4-483DEB36E1D6}|afizyka40\\afizyka40.csproj|solutionrelative:afizyka40\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7FBCD18-216A-41D6-82D4-483DEB36E1D6}|afizyka40\\afizyka40.csproj|c:\\users\\egzamin\\source\\repos\\afizyka40\\afizyka40\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F7FBCD18-216A-41D6-82D4-483DEB36E1D6}|afizyka40\\afizyka40.csproj|solutionrelative:afizyka40\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7FBCD18-216A-41D6-82D4-483DEB36E1D6}|afizyka40\\afizyka40.csproj|c:\\users\\egzamin\\source\\repos\\afizyka40\\afizyka40\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F7FBCD18-216A-41D6-82D4-483DEB36E1D6}|afizyka40\\afizyka40.csproj|solutionrelative:afizyka40\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\egzamin\\source\\repos\\afizyka40\\afizyka40\\App.xaml",
+              "RelativeDocumentMoniker": "afizyka40\\App.xaml",
+              "ToolTip": "C:\\Users\\egzamin\\source\\repos\\afizyka40\\afizyka40\\App.xaml",
+              "RelativeToolTip": "afizyka40\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-30T08:53:23.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\egzamin\\source\\repos\\afizyka40\\afizyka40\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "afizyka40\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\egzamin\\source\\repos\\afizyka40\\afizyka40\\MainWindow.xaml",
+              "RelativeToolTip": "afizyka40\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-30T08:52:56.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\egzamin\\source\\repos\\afizyka40\\afizyka40\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "afizyka40\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\egzamin\\source\\repos\\afizyka40\\afizyka40\\MainWindow.xaml.cs",
+              "RelativeToolTip": "afizyka40\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAswMYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T08:52:55.953Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\egzamin\\source\\repos\\tablice\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B12645ED-6ABF-40D7-AAC7-138D4313F40B}|tablice\\tablice.csproj|c:\\users\\egzamin\\source\\repos\\tablice\\tablice\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B12645ED-6ABF-40D7-AAC7-138D4313F40B}|tablice\\tablice.csproj|solutionrelative:tablice\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B12645ED-6ABF-40D7-AAC7-138D4313F40B}|tablice\\tablice.csproj|c:\\users\\egzamin\\source\\repos\\tablice\\tablice\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B12645ED-6ABF-40D7-AAC7-138D4313F40B}|tablice\\tablice.csproj|solutionrelative:tablice\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\egzamin\\source\\repos\\tablice\\tablice\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "tablice\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\egzamin\\source\\repos\\tablice\\tablice\\MainWindow.xaml",
+              "RelativeToolTip": "tablice\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-23T09:02:51.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\egzamin\\source\\repos\\tablice\\tablice\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "tablice\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\egzamin\\source\\repos\\tablice\\tablice\\MainWindow.xaml.cs",
+              "RelativeToolTip": "tablice\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T09:02:50.787Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
